@@ -1,0 +1,21 @@
+[project]
+name = "class-08"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Anas Seth", email = "m.anasseth00@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "openai-agents>=0.2.5",
+]
+
+[project.scripts]
+class-08 = "class_08:main"
+start-inventory = "inventory_agent.main:start"
+hooks = "hooks.main:start"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
